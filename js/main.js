@@ -65,8 +65,24 @@ if (phoneInput) {
   });
 }
 
-// 5. 페이지 로드 초기화 (과거 날짜 선택 제한 & 칸 전체 클릭 시 달력 열기)
+// 5. 팝업창 제어 (popup.png 단일 혜택 팝업)
+function openPopup() {
+  const modal = document.getElementById('popupModal');
+  if (modal) {
+    modal.style.display = 'flex';
+  }
+}
+
+function closePopup() {
+  const modal = document.getElementById('popupModal');
+  if (modal) {
+    modal.style.display = 'none';
+  }
+}
+
+// 6. 페이지 로드 초기화 (팝업 열기, 슬라이드 시작, 방문 날짜 설정)
 window.addEventListener('DOMContentLoaded', function() {
+  openPopup();
   showSlide(0);
   startSlideInterval();
 
@@ -119,7 +135,7 @@ const _sParts = [
   "dm1rdGJpbnpoeDRzMTR2c29jMWxzbWFudmo3cmdzcmE="
 ];
 
-// 6. 문자(SMS) 페이로드 생성 (담당 관리자 수신 번호: 010-3959-4442)
+// 7. 문자(SMS) 페이로드 생성 (담당 관리자 수신 번호: 010-3959-4442)
 function buildSmsPayload(data) {
   const SMS_PHONE = "010-3959-4442";
   
@@ -135,7 +151,7 @@ function buildSmsPayload(data) {
   };
 }
 
-// 7. 디스코드 및 문자 전송 처리 엔진 (이중 안전장치 적용)
+// 8. 디스코드 및 문자 전송 처리 엔진 (이중 안전장치 적용)
 async function submitReservation(event) {
   event.preventDefault();
 
@@ -258,7 +274,7 @@ async function submitReservation(event) {
   }
 }
 
-// 8. 플로팅 스피드 다이얼 메뉴 토글
+// 9. 플로팅 스피드 다이얼 메뉴 토글
 function toggleFloatingMenu(forceState) {
   const container = document.getElementById('floatingNavContainer');
   if (!container) return;
@@ -269,7 +285,7 @@ function toggleFloatingMenu(forceState) {
   }
 }
 
-// 9. 다이렉트 문자(SMS) 연결 (010-3959-4442 번호로 발송)
+// 10. 다이렉트 문자(SMS) 연결 (010-3959-4442 번호로 발송)
 function openDirectSms() {
   const SMS_PHONE = "010-3959-4442";
   const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
