@@ -170,10 +170,10 @@
       <div class="auto-slider-container">
         <div class="slider-track" id="sliderTrack">
           <div class="slide-item active">
-            <img src="교통망.PNG" alt="수인분당선 오목천역 신분당선 연장 GTX-C GTX-F 광역 교통망">
+            <img src="교통망.jpg" alt="수인분당선 오목천역 신분당선 연장 GTX-C GTX-F 광역 교통망">
           </div>
           <div class="slide-item">
-            <img src="입지 여건 분석.PNG" alt="오현초 영신중 도보 학세권 오목호수공원 황구지천 입지 여건 분석">
+            <img src="입지 여건 분석.jpg" alt="오현초 영신중 도보 학세권 오목호수공원 황구지천 입지 여건 분석">
           </div>
           <div class="slide-item">
             <img src="상가투시도.jpg" alt="단지 하단 스트리트형 근린생활시설 원스톱 라이프 상가 투시도">
@@ -619,6 +619,18 @@
         <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM9 10H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm-8 4H7v2h2v-2zm4 4H7v-2h2v2zm4-4h-2v2h2v-2z"/></svg>
         <span>관심 고객 등록</span>
       </a>
+    </div>
+  </div>
+
+  <!-- [단일 팝업 모달] popup.png 혜택 안내 팝업 -->
+  <div class="popup-overlay" id="popupModal" onclick="if(event.target === this) closePopup();">
+    <div class="popup-box">
+      <a href="#reservation" onclick="closePopup();" title="상담 예약 바로가기">
+        <img src="popup.png" alt="수원 초역세권 34평 6억대 파격적인 입주 지원금 즉시 입주 가능 전세 있음 계약시 상품권 100만원">
+      </a>
+      <div class="popup-actions">
+        <button type="button" class="btn-popup-close" onclick="closePopup()">닫기</button>
+      </div>
     </div>
   </div>
 
